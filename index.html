@@ -1,129 +1,243 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>بتول القحطاني | بورتفوليو علوم حاسب</title>
-    <style>
-        body {
-            font-family: Tahoma, sans-serif;
-            background: linear-gradient(135deg, #f4f7f6, #e2e8f0);
-            color: #333;
-            text-align: center;
-            padding: 30px 15px;
-            margin: 0;
-        }
-        .container {
-            max-width: 700px;
-            margin: auto;
-        }
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 20px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            margin-bottom: 20px;
-        }
-        h1 { color: #1e293b; margin-bottom: 5px; }
-        .subtitle { color: #0ea5e9; font-weight: bold; margin-bottom: 15px; }
-        p { color: #64748b; line-height: 1.8; font-size: 15px; }
-        
-        .skills {
-            display: flex;
-            justify-content: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin: 15px 0;
-        }
-        .tag {
-            background: #f1f5f9;
-            color: #334155;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 13px;
-            font-weight: bold;
-        }
-        
-        .projects-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .project-card {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            padding: 15px;
-            border-radius: 12px;
-            text-align: right;
-        }
-        .project-title {
-            font-weight: bold;
-            color: #1e293b;
-            margin-bottom: 5px;
-        }
-        .project-desc {
-            font-size: 13px;
-            color: #64748b;
-            margin-bottom: 10px;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بتول القحطاني | بورتفوليو علوم حاسب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      transition: all 0.25s ease;
+    }
 
-        .btn {
-            display: inline-block;
-            background: #0ea5e9;
-            color: white;
-            padding: 8px 20px;
-            border-radius: 20px;
-            text-decoration: none;
-            font-size: 14px;
-            transition: background 0.3s;
-        }
-        .btn:hover { background: #0284c7; }
-        .btn-small {
-            padding: 4px 12px;
-            font-size: 12px;
-        }
-    </style>
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: linear-gradient(135deg, #eef2f7 0%, #dce7f5 100%);
+      color: #2d3748;
+      text-align: center;
+      padding: 40px 15px;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 35px 30px;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(30, 41, 59, 0.07);
+      margin-bottom: 25px;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+
+    h1 {
+      color: #1a202c;
+      font-size: 2rem;
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      color: #0284c7;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+    }
+
+    .bio {
+      color: #4a5568;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      max-width: 550px;
+      margin: 0 auto 24px;
+    }
+
+    .skills-title {
+      font-weight: 700;
+      color: #2d3748;
+      margin-bottom: 12px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .skill-badge {
+      background: #f0f9ff;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .skill-badge:hover {
+      background: #0284c7;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0284c7;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+
+    .btn:hover {
+      background: #0369a1;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #0284c7;
+      border: 2px solid #0284c7;
+      box-shadow: none;
+      margin-right: 8px;
+    }
+
+    .btn-outline:hover {
+      background: #f0f9ff;
+      color: #0369a1;
+    }
+
+    h2 {
+      color: #1a202c;
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      font-weight: 800;
+    }
+
+    .project-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+      text-align: right;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .project-item:hover {
+      border-color: #93c5fd;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .project-info h3 {
+      margin: 0 0 6px 0;
+      color: #1e293b;
+      font-size: 1.15rem;
+    }
+
+    .project-info p {
+      margin: 0;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+
+    .project-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      background: #e2e8f0;
+      color: #475569;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-top: 8px;
+      font-weight: 700;
+    }
+
+    footer {
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .project-item {
+        text-align: center;
+        justify-content: center;
+      }
+      .btn-outline {
+        margin-right: 0;
+        margin-top: 10px;
+      }
+    }
+  </style>
 </head>
 <body>
 
-    <div class="container">
-        <!-- الكرت الرئيسي -->
-        <div class="card">
-            <h1>مرحباً، أنا بتول 👩‍💻</h1>
-            <div class="subtitle">طالبة علوم حاسب وتطوير الويب</div>
-            <p>أخطو خطواتي الأولى بشغف في عالم البرمجة، وأبني مشاريعي البرمجية خطوة بخطوة.</p>
-            
-            <p><strong>مهاراتي التقنية:</strong></p>
-            <div class="skills">
-                <span class="tag">Python</span>
-                <span class="tag">Java</span>
-                <span class="tag">SQL</span>
-                <span class="tag">HTML/CSS</span>
-            </div>
+  <div class="container">
+    <!-- البطاقة التعريفية -->
+    <div class="card">
+      <h1>مرحباً، أنا بتول 👩‍💻</h1>
+      <div class="subtitle">طالبة علوم حاسب وتطوير الويب</div>
+      <p class="bio">
+        أخطو خطواتي الأولى بشغف في عالم البرمجة، وأبني مشاريعي البرمجية وتطبيقات قواعد البيانات خطوة بخطوة.
+      </p>
 
-            <a href="https://github.com/BatoolTech" target="_blank" class="btn">زيارة حسابي على GitHub</a>
-        </div>
+      <div class="skills-title">مهاراتي التقنية</div>
+      <div class="skills">
+        <span class="skill-badge">HTML / CSS</span>
+        <span class="skill-badge">SQL</span>
+        <span class="skill-badge">Java</span>
+        <span class="skill-badge">Python</span>
+      </div>
 
-        <!-- كرت المشاريع -->
-        <div class="card" style="text-align: right;">
-            <h2 style="color: #1e293b; font-size: 20px; text-align: center; margin-bottom: 15px;">مشاريعي البرمجية 🚀</h2>
-            
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-title">لعبة الأسئلة (Python Quiz)</div>
-                    <div class="project-desc">لعبة تفاعلية برمجية تختبر المعلومات العامة باستخدام لغة بايثون.</div>
-                    <a href="https://github.com/BatoolTech" target="_blank" class="btn btn-small">عرض الكود</a>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-title">إدارة قواعد البيانات (SQL Server)</div>
-                    <div class="project-desc">تصميم وتنفيذ جداول واستعلامات قواعد بيانات متكاملة.</div>
-                    <a href="https://github.com/BatoolTech" target="_blank" class="btn btn-small">عرض الكود</a>
-                </div>
-            </div>
-        </div>
+      <div>
+        <a href="https://github.com/BatoolTech" target="_blank" class="btn">حسابي على GitHub</a>
+        <a href="https://www.linkedin.com" target="_blank" class="btn btn-outline">حسابي على LinkedIn</a>
+      </div>
     </div>
+
+    <!-- قسم المشاريع -->
+    <div class="card">
+      <h2>مشاريعي البرمجية 🚀</h2>
+
+      <div class="project-item">
+        <div class="project-info">
+          <h3>لعبة الأسئلة (Python Quiz)</h3>
+          <p>لعبة تفاعلية برمجية تختبر المعلومات العامة مع حساب النقاط تلقائياً.</p>
+          <span class="project-tag">Python</span>
+        </div>
+        <a href="https://github.com/BatoolTech" target="_blank" class="btn">عرض الكود</a>
+      </div>
+
+      <div class="project-item">
+        <div class="project-info">
+          <h3>إدارة قواعد البيانات (SQL Server)</h3>
+          <p>تصميم وتنفيذ جداول وعلاقات واستعلامات قواعد بيانات متكاملة.</p>
+          <span class="project-tag">SQL Server</span>
+        </div>
+        <a href="https://github.com/BatoolTech" target="_blank" class="btn">عرض الكود</a>
+      </div>
+    </div>
+
+    <footer>
+      صُنع بكل شغف بواسطة بتول © 2026
+    </footer>
+  </div>
 
 </body>
 </html>
